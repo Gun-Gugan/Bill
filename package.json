@@ -1,0 +1,15 @@
+{
+  "homepage": "https://gun-gugan.github.io/Bill",
+  "name": "billing",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "concurrently \"npm run start --prefix server\" \"npm run dev --prefix client\"",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0",
+    "gh-pages": "^6.3.0"
+  }
+}
